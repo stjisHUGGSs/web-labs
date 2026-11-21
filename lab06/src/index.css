@@ -1,0 +1,231 @@
+/* Общие стили */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f5f7;
+  color: #1f2937;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+}
+
+/* Подсказка про отсутствующий ключ */
+.notice {
+  padding: 0.75rem 1rem;
+  background: #fef3c7;
+  border: 1px solid #f59e0b;
+  border-radius: 6px;
+}
+
+/* Форма поиска */
+.search-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.search-form input {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  font-size: 1rem;
+  border: 1px solid #9ca3af;
+  border-radius: 6px;
+}
+
+button {
+  padding: 0.6rem 1.1rem;
+  font-size: 1rem;
+  color: #fff;
+  background: #2563eb;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Фильтр по году */
+.year-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1rem 0 0;
+  padding: 0.5rem 0.9rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
+.year-filter legend {
+  padding: 0 0.4rem;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.year-filter label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.year-filter input {
+  width: 5rem;
+  padding: 0.35rem 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #9ca3af;
+  border-radius: 6px;
+}
+
+.field-error {
+  margin: 0;
+  color: #b91c1c;
+  font-size: 0.9rem;
+}
+
+/* История поиска */
+.history {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.chip {
+  padding: 0.25rem 0.7rem;
+  font-size: 0.9rem;
+  color: #1d4ed8;
+  background: #dbeafe;
+  border-radius: 999px;
+}
+
+.chip:disabled {
+  color: #fff;
+}
+
+.link-button {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.9rem;
+  color: #6b7280;
+  background: none;
+  text-decoration: underline;
+}
+
+/* Сообщения о состояниях */
+.message {
+  margin: 2rem 0;
+  text-align: center;
+  color: #6b7280;
+}
+
+.error {
+  margin: 2rem 0;
+  padding: 0.75rem 1rem;
+  text-align: center;
+  color: #b91c1c;
+  background: #fee2e2;
+  border-radius: 6px;
+}
+
+.error p {
+  margin: 0;
+}
+
+/* Спиннер: кольцо, у которого одна сторона цветная, а само оно вращается */
+.spinner {
+  display: inline-block;
+  width: 1.1rem;
+  height: 1.1rem;
+  vertical-align: middle;
+  border: 3px solid #d1d5db;
+  border-top-color: #2563eb;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+.spinner--small {
+  width: 0.9rem;
+  height: 0.9rem;
+  border-width: 2px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Сетка карточек: столбцы сами подстраиваются под ширину окна */
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.movie-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+.movie-card img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  background: #e5e7eb;
+}
+
+.movie-card__body {
+  padding: 0.75rem;
+}
+
+.movie-card h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.05rem;
+}
+
+.movie-card p {
+  margin: 0.2rem 0;
+  font-size: 0.9rem;
+}
+
+/* Описание ограничено тремя строками */
+.movie-card__plot {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+  color: #4b5563;
+}
+
+.movie-card__plot--muted {
+  color: #9ca3af;
+}
+
+/* Пагинация */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
