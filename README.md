@@ -15,6 +15,8 @@
 | 5 | Каталог товаров: `fetch`, `useEffect`, `AbortController`, фильтры | [lab05](reports/lab05.md) |
 | 6 | Поиск фильмов: OMDb API, debounce, пагинация, история | [lab06](reports/lab06.md) |
 | 7 | Маршрутизация: `react-router-dom`, `/movie/:id`, `useSearchParams` | [lab07](reports/lab07.md) |
+| 8 | ToDo-лист: React, localStorage, подъём состояния, фильтры | [lab08](reports/lab08.md) |
+| 9 | Валидация формы, debounce-поиск, AbortController | [lab09](reports/lab09.md) |
 
 ## Запуск
 
